@@ -1,0 +1,36 @@
+💓可爱的：{{name.DATA}}
+📅今天是：{{date.DATA}} {{week.DATA}}
+☁️今日{{city.DATA}}天气：{{weather.DATA}}
+🌡️温度：{{min_temperature.DATA}}°C-{{max_temperature.DATA}}°C
+🎂距离你这个小笨蛋的生日还有：{{birthday_days.DATA}}天
+🎇{{holiday1.DATA}}{{holiday2.DATA}}{{holiday3.DATA}}{{holiday4.DATA}}{{holiday5.DATA}}
+💬{{message1.DATA}}{{message2.DATA}}{{message3.DATA}}
+✨今日运势：{{lf1.DATA}}{{lf2.DATA}}{{lf3.DATA}}{{lf4.DATA}}{{lf5.DATA}}{{lf6.DATA}}{{lf7.DATA}}{{lf8.DATA}}{{lf9.DATA}}{{lf10.DATA}}
+ʕ•̫͡•ʔ•̫͡•ཻʕ•̫͡•ʔ•͓͡•ʔʕ•̫͡•ʔ•̫͡•ཻʕ•̫͡•ʔ•͓͡•ʔʕ•̫͡•ʔ
+
+
+
+ 🗓️ {{date.DATA}} {{week.DATA}}
+ 🌍城市：{{city.DATA}}
+ ☁️今日天气：{{weather.DATA}}
+ 🌡️温度： {{min_temperature.DATA}}°C-{{max_temperature.DATA}}°C
+ 🧭风向：{{wind_direction.DATA}}
+ 🌀风级：{{wind_scale.DATA}}
+ 💧湿度：{{shidu.DATA}}
+ 🫧空气质量：{{aqi.DATA}}
+ 📋温馨提示：{{notice.DATA}}
+ 🔔{{weekend1.DATA}}{{weekend2.DATA}}{{weekend3.DATA}}
+ 每日一句 😋
+ 中文：{{text_cn.DATA}}
+ English：{{text_en.DATA}}
+
+
+
+🌛夜间天气：{{textNight.DATA}}
+☁️白天风向：{{windDirDay.DATA}}
+☁️夜间风向：{{windDirNight.DATA}}
+🐝风力等级：{{windScaleDay.DATA}}
+🌄日出时间：{{sunrise.DATA}}
+🌄日落时间：{{sunset.DATA}}
+💗：{{note1.DATA}}{{note2.DATA}}{{note3.DATA}}{{note4.DATA}}{{note5.DATA}}
+🎉
