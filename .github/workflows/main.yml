@@ -4,8 +4,8 @@ on:
   schedule:
      # 启动时间，为 UTC 时间对应北京时间早7点05分
     - cron : '05 23 * * *'
-    # 启动时间，为 UTC 时间对应北京时间晚上10点05分
-    - cron : '05 14 * * *'
+    # 启动时间，为 UTC 时间对应北京时间晚上11点41分
+    - cron : '41 15 * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,6 +38,7 @@ jobs:
 
     env:
       APP_KEY: ${{ secrets.APP_KEY }}
+      APP_HOST: ${{ secrets.APP_HOST }}
       APP_ID: ${{ secrets.APP_ID }}
       APP_SECRET: ${{ secrets.APP_SECRET }}
       TEMPLATE_ID_DAY: ${{ secrets.TEMPLATE_ID_DAY }}
